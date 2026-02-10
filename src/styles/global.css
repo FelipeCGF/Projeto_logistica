@@ -1,0 +1,66 @@
+:root {
+  /* Warehouse Theme Colors */
+  --bg-dark: #0f172a;       /* Slate 900 */
+  --bg-card: #1e293b;       /* Slate 800 */
+  --bg-light: #f1f5f9;      /* Slate 100 */
+  
+  --text-primary: #f8fafc;  /* Slate 50 */
+  --text-secondary: #94a3b8;/* Slate 400 */
+  --text-dark: #0f172a;     /* Slate 900 */
+
+  --accent-primary: #f59e0b; /* Amber 500 (Safety Orange/Yellow) */
+  --accent-hover: #d97706;   /* Amber 600 */
+  --accent-danger: #ef4444;  /* Red 500 */
+  --accent-success: #22c55e; /* Green 500 */
+
+  --border-color: #334155;   /* Slate 700 */
+  
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+  
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  
+  --font-main: 'Inter', system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
